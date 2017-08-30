@@ -10,7 +10,7 @@ For people that is concerned about code quality, the auto generated code when us
 * Based on your class, invoke methods using 3 lines of code
 
 ## Getting Started _(in construction)_
-* Using the library
+* [Referencing the Library](https://github.com/HodStudio/XitSoap/wiki/Referencing-the-Library)
 * Make a simple call
 * Adding Parameters
 * Using the typed return
