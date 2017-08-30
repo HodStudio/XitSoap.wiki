@@ -1,5 +1,3 @@
-# Welcome to the XitSoap wiki!
-
 XitSoap is a library that replace the usage of the old Web References on Visual Studio.
 
 For people that is concerned about code quality, the auto generated code when use some Web Reference is a completely shit. It has a lot of things that you normally you don't want to care about. And for this, we created the **_XitSoap_**!
