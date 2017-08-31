@@ -11,7 +11,7 @@ For people that is concerned about code quality, the auto generated code when us
 
 ## Getting Started _(in construction)_
 * [Referencing the Library](https://github.com/HodStudio/XitSoap/wiki/Referencing-the-Library)
-* Make a simple call
+* [Make a simple call](https://github.com/HodStudio/XitSoap/wiki/Make-a-simple-call)
 * Adding Parameters
 * Using the typed return
 * Using the **ServiceCatalog** and the **WsContract**
