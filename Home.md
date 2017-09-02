@@ -13,7 +13,7 @@ For people that is concerned about code quality, the auto generated code when us
 * [[Referencing the Library|Referencing-the-Library]]
 * [[Make a simple call|Make-a-simple-call]]
 * [[Adding Parameters|Adding-Parameters]]
-* [[Calling a web method without use a typed return|Calling-a-web%20method-without-use-a-typed-return]]
+* [[Calling a web method without use a typed return|Calling-a-web-method-without-use-a-typed-return]]
 * [[Using the **WsContract** and the **ServiceCatalog**|Using-the-WsContract-and-the-ServiceCatalog]]
 * [[Using the **WsContract** just to use the namespace|Using-the-WsContract-just-to-use-the-namespace]]
 * [[Using the **WsMapper**: no more ugly properties!|Using-the-WsMapper:-no-more-ugly-properties!]]
