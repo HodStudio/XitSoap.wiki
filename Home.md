@@ -7,16 +7,17 @@ For people that is concerned about code quality, the auto generated code when us
 * Flexible to support any call
 * Untie you from the web service model (no more classes with ugly names! 😃 )
 * Simple to code, simple to use
-* Based on your class, invoke methods using 3 lines of code
+* Invoke web methods using 2 lines of code (+*n* lines, depending on the number of parameters that you have to provide)
 
 ## Getting Started _(in construction)_
 * [Referencing the Library](https://github.com/HodStudio/XitSoap/wiki/Referencing-the-Library)
 * [Make a simple call](https://github.com/HodStudio/XitSoap/wiki/Make-a-simple-call)
 * [Adding Parameters](https://github.com/HodStudio/XitSoap/wiki/Adding-Parameters)
-* Using the typed return
-* Using the **ServiceCatalog** and the **WsContract**
-* Using the WsMapper: no more ugly properties!
+* [Calling a web method without use a typed return](https://github.com/HodStudio/XitSoap/wiki/Calling-a-web%20method-without-use-a-typed-return)
+* [Using the **WsContract** and the **ServiceCatalog**](https://github.com/HodStudio/XitSoap/wiki/Using-the-WsContract-and-the-ServiceCatalog)
+* [Using the **WsContract** just to use the namespace](https://github.com/HodStudio/XitSoap/wiki/Using-the-WsContract-just-to-use-the-namespace)
+* [Using the WsMapper: no more ugly properties!](https://github.com/HodStudio/XitSoap/wiki/Using-the-WsMapper:-no-more-ugly-properties)
 
 ## Road Map _(in eternal construction!)_
 Based on the feedback received, we are planing our next releases!
-* WsStrip: remove some part from the Xml returned from the response to have beautifier classes!
+* **WsStrip**: remove some part from the Xml returned from the response to have beautifier classes!
