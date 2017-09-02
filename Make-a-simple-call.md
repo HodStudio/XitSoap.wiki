@@ -7,3 +7,11 @@ var wsCon = new WebService("http://localhost/XitSoap/ProductService.asmx");
 var result = wsCon.Invoke<Product>("GetProduct");
 ```
 **2 Lines. Request done!**
+
+### _And if I want to provide the namespace, will it take too much effort?_
+No. The **WebService** constructor has a overload where you can provide the namespace.
+```cs
+var wsCon = new WebService("http://localhost/XitSoap/ProductService.asmx", "http://tempuri.org/");
+var result = wsCon.Invoke<Product>("GetProduct");
+```
+**Still 2 Lines. Request done!**
