@@ -16,7 +16,7 @@ For people that is concerned about code quality, the auto generated code when us
 * [Calling a web method without use a typed return](https://github.com/HodStudio/XitSoap/wiki/4.-Calling-a-web%20method-without-use-a-typed-return)
 * [Using the **WsContract** and the **ServiceCatalog**](https://github.com/HodStudio/XitSoap/wiki/5.-Using-the-WsContract-and-the-ServiceCatalog)
 * [Using the **WsContract** just to use the namespace](https://github.com/HodStudio/XitSoap/wiki/6.-Using-the-WsContract-just-to-use-the-namespace)
-* [Using the **WsMapper**: no more ugly properties!](https://github.com/HodStudio/XitSoap/wiki/7.-Using-the-WsMapper:-no-more-ugly-properties)
+* [Using the **WsMapper**: no more ugly properties!](https://github.com/HodStudio/XitSoap/wiki/7.-Using-the-WsMapper:-no-more-ugly-properties!)
 
 ## Road Map _(in eternal construction!)_
 Based on the feedback received, we are planing our next releases!
