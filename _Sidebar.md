@@ -1,5 +1,5 @@
 * [[Home|]]
-* [[Migrating from v1 to v2|0.1.-Migrating-from-v1-to-v2]]
+* [[Migrating from v1 to v2|Migrating-from-v1-to-v2]]
 * [[Referencing the Library|Referencing-the-Library]]
 * [[Make a simple call|Make-a-simple-call]]
 * [[Adding Parameters|Adding-Parameters]]
