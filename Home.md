@@ -20,4 +20,5 @@ For people that is concerned about code quality, the auto generated code when us
 
 ## Road Map _(in eternal construction!)_
 Based on the feedback received, we are planing our next releases!
+* Authentication: provide credential information to use the web service.
 * **WsStrip**: remove some part from the Xml returned from the response to have beautifier classes!
