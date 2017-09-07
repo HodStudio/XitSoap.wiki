@@ -1,3 +1,4 @@
+![Xit Soap](https://github.com/HodStudio/XitSoap/blob/master/xitSoap.png?raw=true)
 * [[Home|]]
 * [[Migrating from v1 to v2|Migrating-from-v1-to-v2]]
 * [[Referencing the Library|Referencing-the-Library]]
