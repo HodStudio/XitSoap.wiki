@@ -10,3 +10,4 @@
 * [[Using the WsContract and the ServiceCatalog|Using-the-WsContract-and-the-ServiceCatalog]]
 * [[Using the WsContract just to use the namespace|Using-the-WsContract-just-to-use-the-namespace]]
 * [[Using the WsMapper: no more ugly properties!|Using-the-WsMapper:-no-more-ugly-properties!]]
+* [[SoapActionComplement: because sometimes it's necessary even more!|SoapActionComplement:-because-sometimes-it's-necessary-even-more!]]
