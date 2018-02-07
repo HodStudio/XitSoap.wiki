@@ -24,7 +24,5 @@ For people that is concerned about code quality, the auto generated code when us
 ## Road Map _(in eternal construction!)_
 Based on the feedback received, we are planing our next releases!
 
-* **SoapActionComplement**: some situations needs more information on the SOAPAction header parameter. Now _XitSoap_ has a way to receive and use this information.
-
 ### Future
 * **WsStrip**: remove some part from the Xml returned from the response to have beautifier classes!
