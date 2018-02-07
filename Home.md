@@ -13,6 +13,7 @@ For people that is concerned about code quality, the auto generated code when us
 * [[Referencing the Library|Referencing-the-Library]]
 * [[Make a simple call|Make-a-simple-call]]
 * [[Adding Parameters|Adding-Parameters]]
+* [[Adding Authentication|Adding-Authentication]]
 * [[Calling a web method without use a typed return|Calling-a-web-method-without-use-a-typed-return]]
 * [[Using the WsContract and the ServiceCatalog|Using-the-WsContract-and-the-ServiceCatalog]]
 * [[Using the WsContract just to use the namespace|Using-the-WsContract-just-to-use-the-namespace]]
@@ -21,11 +22,7 @@ For people that is concerned about code quality, the auto generated code when us
 ## Road Map _(in eternal construction!)_
 Based on the feedback received, we are planing our next releases!
 
-### Version 2.1.0 in beta!!
-Know more [[clicking here!|https://github.com/HodStudio/XitSoap/releases/tag/2.1.0-beta]]
-
 * **SoapActionComplement**: some situations needs more information on the SOAPAction header parameter. Now _XitSoap_ has a way to receive and use this information.
-* **Authentication**: provide credential information to use the web service.
 
 ### Future
 * **WsStrip**: remove some part from the Xml returned from the response to have beautifier classes!
