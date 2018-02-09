@@ -24,6 +24,12 @@ For people that is concerned about code quality, the auto generated code when us
 
 ## Road Map _(in eternal construction!)_
 Based on the feedback received, we are planing our next releases!
+## ## 
+### Version 2.2.0 in beta!!
+Know more [[clicking here!|https://github.com/HodStudio/XitSoap/releases/tag/v2.2.0-beta]]
+
+* **CookieContainer**: implementing [[CookieContainer #10|https://github.com/HodStudio/XitSoap/issues/10]].
+* **NetStandard**: generating the library compatible with [[NetStandard #11|https://github.com/HodStudio/XitSoap/issues/11]].
 
 ### Future
 * **WsStrip**: remove some part from the Xml returned from the response to have beautifier classes!
