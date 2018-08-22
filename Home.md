@@ -33,3 +33,4 @@ Know more [[clicking here!|https://www.nuget.org/packages/HodStudio.XitSoap/]]
 
 ### Future
 * **WsStrip**: remove some part from the XML returned from the response to have beautifier classes!
+* **Multipart Requests**: enable the XitSoap to make Multipart Requests.
